@@ -73,6 +73,14 @@
       "locator": "https://www.esotericarchives.com/dee/hm.htm",
       "source_type": "primary_text",
       "citation_note": "Modern transcription identified by its editor as based on Dee's manuscript; use alongside the British Library catalogue and preserve editorial status."
+    },
+    {
+      "source_id": "S_DEE_3188_THESIS",
+      "title": "John Dee's Actions with Spirits: 22 December 1581 to 23 May 1583, Vol. I",
+      "date_label": "Christopher Lionel Whitby, University of Birmingham PhD thesis, October 1981",
+      "locator": "https://etheses.bham.ac.uk/id/eprint/3149/1/Whitby82PhD1.pdf#page=136",
+      "source_type": "scholarly_study",
+      "citation_note": "Discusses a 49-spirit table in Sloane MS 3188, arranged in seven septenaries with a king and prince in each. This concerns the Actions manuscript Sloane MS 3188, not the Heptarchia Mystica section in Sloane MS 3191."
     }
   ],
   "claims": [
@@ -183,6 +191,19 @@
         "S_DEE_EDITION"
       ],
       "note": "This is a distinct Dee corpus. No relationship between Dee's manuscript and Belial is asserted by these sources."
+    },
+    {
+      "claim_id": "C_DEE_3188_49",
+      "subject": "Forty-Nine Spirits table",
+      "predicate": "organized_as",
+      "object": "seven septenaries, each with a king and a prince, in the Sloane MS 3188 Actions material",
+      "period": "John Dee's Actions with spirits, 1581–1583",
+      "claim_type": "scholarly_interpretation",
+      "epistemic_status": "documented",
+      "source_ids": [
+        "S_DEE_3188_THESIS"
+      ],
+      "note": "Keep this table attached to Sloane MS 3188. Do not attribute it to Sloane MS 3191 solely because both manuscripts participate in Dee's wider angelic-magic work."
     }
   ],
   "relations": [
