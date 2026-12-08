@@ -34,3 +34,12 @@ From this directory:
     python -m unittest -v test_symbolic_evolution.py
 
 No third-party dependencies are required.
+
+## Dee manuscript separation
+
+The dataset distinguishes Sloane MS 3191, whose fols. 32r–51r contain the
+seven-chapter *Heptarchia Mystica*, from Sloane MS 3188, the earlier Actions
+records. Christopher Whitby's University of Birmingham thesis discusses a
+49-spirit table in the Sloane MS 3188 material, arranged as seven septenaries
+with a king and prince in each. These structures must not be merged or
+reassigned between manuscripts without folio-level evidence.
