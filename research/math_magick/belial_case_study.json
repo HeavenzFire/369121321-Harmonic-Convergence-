@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0",
+  "title": "Belial: a source-grounded semantic transformation case study",
+  "sources": [
+    {
+      "source_id": "S_HEB_LEX",
+      "title": "Theological Dictionary of the Old Testament, entry on beliyya'al",
+      "date_label": "Scholarly reference; edition details to be finalized",
+      "locator": "https://azahari.blog/wp-content/uploads/2024/12/theological-dictionary-of-theold-testament-2.pdf#page=149",
+      "source_type": "lexical_reference",
+      "citation_note": "Summarizes competing etymological proposals and states that the etymological problem is unresolved."
+    },
+    {
+      "source_id": "S_1QS",
+      "title": "Community Rule (1QS), Hebrew transcription",
+      "date_label": "Copy c. 100–75 BCE; composition commonly placed in 2nd century BCE",
+      "locator": "https://fontes.page/texts/dss-community-rule/",
+      "source_type": "primary_text",
+      "citation_note": "Abegg transcription; editorial notes identify בליעל at 1QS 1:18 and 1:24 as the proper name of the leader of the forces of darkness."
+    },
+    {
+      "source_id": "S_1QM",
+      "title": "War Scroll (1QM), Hebrew transcription",
+      "date_label": "Copy late 1st century BCE; composition c. 2nd–1st century BCE",
+      "locator": "https://fontes.page/texts/dss-war-scroll/",
+      "source_type": "primary_text",
+      "citation_note": "Abegg transcription; 1QM 1:1 refers to the army of Belial. See 1QM 13:10–11 for Belial as a hostile angel created under God's sovereignty."
+    },
+    {
+      "source_id": "S_QUMRAN_STUDY",
+      "title": "New Testament Satanology and Leading Suprahuman Opponents in Second Temple Jewish Literature",
+      "date_label": "Journal of Theological Studies, 2019",
+      "locator": "https://academic.oup.com/jts/article/70/1/21/5404472",
+      "source_type": "scholarly_study",
+      "citation_note": "Discusses Belial in 1QM and 1QS, cosmic dualism, and divine sovereignty."
+    },
+    {
+      "source_id": "S_2COR",
+      "title": "2 Corinthians 6:15 commentary and textual discussion",
+      "date_label": "BYU Studies, Paul's Second Epistle to the Corinthians",
+      "locator": "https://byustudies.byu.edu/online-book/pauls-second-epistle-to-the-corinthians/i-will-be-a-father-to-you-108",
+      "source_type": "scholarly_study",
+      "citation_note": "Explains Beliar as a form derived from Hebrew beliyya'al and its contrast with Christ in 2 Corinthians 6:15."
+    },
+    {
+      "source_id": "S_WEYER",
+      "title": "Johann Weyer, Pseudomonarchia Daemonum, §23",
+      "date_label": "1577; digital edition updated 2026",
+      "locator": "https://www.esotericarchives.com/solomon/weyer.htm",
+      "source_type": "primary_text",
+      "citation_note": "Weyer's Belial entry describes a king, attributes eighty legions, and transmits a claim about creation after Lucifer. These are claims within the text, not claims about real supernatural beings."
+    },
+    {
+      "source_id": "S_SCOT",
+      "title": "Reginald Scot, The Discoverie of Witchcraft, Book XV",
+      "date_label": "1584",
+      "locator": "https://www.magicgatebg.com/Books/Discoverie%20of%20Witchcraft%2C%201584%20by%20Reginald%20Scot%20Booke%20XV.pdf",
+      "source_type": "primary_text",
+      "citation_note": "Early English transmission of Weyer's catalogue; Scot frames such material within a skeptical attack on witchcraft claims."
+    },
+    {
+      "source_id": "S_DEE_CATALOG",
+      "title": "British Library catalogue: Sloane MS 3191",
+      "date_label": "Manuscript dated 1584–1585",
+      "locator": "https://searcharchives.bl.uk/catalog/040-002115575",
+      "source_type": "manuscript_catalogue",
+      "citation_note": "Catalogues Dee's handwritten manuscript; fols. 32r–51r contain the seven-chapter Heptarchia Mystica on the mystical rule of the seven planets. Images currently unavailable in the catalogue."
+    },
+    {
+      "source_id": "S_DEE_EDITION",
+      "title": "De Heptarchia Mystica of John Dee, digital transcription",
+      "date_label": "Modern transcription of Sloane MS 3191",
+      "locator": "https://www.esotericarchives.com/dee/hm.htm",
+      "source_type": "primary_text",
+      "citation_note": "Modern transcription identified by its editor as based on Dee's manuscript; use alongside the British Library catalogue and preserve editorial status."
+    },
+    {
+      "source_id": "S_DEE_3188_THESIS",
+      "title": "John Dee's Actions with Spirits: 22 December 1581 to 23 May 1583, Vol. I",
+      "date_label": "Christopher Lionel Whitby, University of Birmingham PhD thesis, October 1981",
+      "locator": "https://etheses.bham.ac.uk/id/eprint/3149/1/Whitby82PhD1.pdf#page=136",
+      "source_type": "scholarly_study",
+      "citation_note": "Discusses a 49-spirit table in Sloane MS 3188, arranged in seven septenaries with a king and prince in each. This concerns the Actions manuscript Sloane MS 3188, not the Heptarchia Mystica section in Sloane MS 3191."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C_BIBLE",
+      "subject": "beliyya'al",
+      "predicate": "used_as",
+      "object": "a term for worthless or wicked persons in biblical Hebrew contexts",
+      "period": "Hebrew Bible",
+      "claim_type": "textual_observation",
+      "epistemic_status": "documented",
+      "source_ids": [
+        "S_HEB_LEX"
+      ],
+      "note": "Semantic summary only; not every occurrence is a proper name and one etymology is not certain."
+    },
+    {
+      "claim_id": "C_ETYM",
+      "subject": "beliyya'al",
+      "predicate": "has_debated_etymology",
+      "object": "common proposal: beli (without) + ya'al (benefit/use); alternatives remain in scholarship",
+      "period": "Hebrew philology",
+      "claim_type": "scholarly_interpretation",
+      "epistemic_status": "disputed",
+      "source_ids": [
+        "S_HEB_LEX"
+      ],
+      "note": "Do not encode 'without worth' as a settled derivation."
+    },
+    {
+      "claim_id": "C_1QS",
+      "subject": "Belial",
+      "predicate": "portrayed_as",
+      "object": "proper-name leader associated with the forces of darkness",
+      "period": "Second Temple Judaism; Community Rule",
+      "claim_type": "textual_observation",
+      "epistemic_status": "documented",
+      "source_ids": [
+        "S_1QS",
+        "S_QUMRAN_STUDY"
+      ],
+      "note": "The text's redaction history and interpretation of individual passages remain visible research questions."
+    },
+    {
+      "claim_id": "C_1QM",
+      "subject": "Belial",
+      "predicate": "portrayed_as",
+      "object": "leader of the opposing army and a hostile angel; created under God's sovereignty",
+      "period": "Second Temple Judaism; War Scroll",
+      "claim_type": "textual_observation",
+      "epistemic_status": "documented",
+      "source_ids": [
+        "S_1QM",
+        "S_QUMRAN_STUDY"
+      ],
+      "note": "The manuscript's theological framing does not present Belial as an independent power equal to God."
+    },
+    {
+      "claim_id": "C_PAUL",
+      "subject": "Beliar",
+      "predicate": "contrasted_with",
+      "object": "Christ in 2 Corinthians 6:15",
+      "period": "First-century Christianity",
+      "claim_type": "textual_observation",
+      "epistemic_status": "documented",
+      "source_ids": [
+        "S_2COR"
+      ],
+      "note": "Beliar is discussed as deriving from Hebrew beliyya'al; direct dependence on one Qumran scroll is not established."
+    },
+    {
+      "claim_id": "C_WEYER",
+      "subject": "Belial",
+      "predicate": "catalogued_as",
+      "object": "a king with attributed offices and eighty legions in Pseudomonarchia Daemonum §23",
+      "period": "Early modern demonological literature; 1577",
+      "claim_type": "textual_observation",
+      "epistemic_status": "documented",
+      "source_ids": [
+        "S_WEYER"
+      ],
+      "note": "Record what Weyer's text says, not an assertion that such beings or powers exist."
+    },
+    {
+      "claim_id": "C_SCOT",
+      "subject": "Beliall",
+      "predicate": "transmitted_in",
+      "object": "Reginald Scot's English rendering of Weyer's catalogue",
+      "period": "Early modern print; 1584",
+      "claim_type": "textual_observation",
+      "epistemic_status": "documented",
+      "source_ids": [
+        "S_SCOT",
+        "S_WEYER"
+      ],
+      "note": "Scot's skeptical editorial framing matters; transmission is not endorsement."
+    },
+    {
+      "claim_id": "C_DEE",
+      "subject": "Heptarchia Mystica",
+      "predicate": "organized_around",
+      "object": "seven chapters on the mystical rule of the seven planets in Sloane MS 3191",
+      "period": "John Dee; manuscript dated 1584–1585, related conferences beginning 1582",
+      "claim_type": "textual_observation",
+      "epistemic_status": "documented",
+      "source_ids": [
+        "S_DEE_CATALOG",
+        "S_DEE_EDITION"
+      ],
+      "note": "This is a distinct Dee corpus. No relationship between Dee's manuscript and Belial is asserted by these sources."
+    },
+    {
+      "claim_id": "C_DEE_3188_49",
+      "subject": "Forty-Nine Spirits table",
+      "predicate": "organized_as",
+      "object": "seven septenaries, each with a king and a prince, in the Sloane MS 3188 Actions material",
+      "period": "John Dee's Actions with spirits, 1581–1583",
+      "claim_type": "scholarly_interpretation",
+      "epistemic_status": "documented",
+      "source_ids": [
+        "S_DEE_3188_THESIS"
+      ],
+      "note": "Keep this table attached to Sloane MS 3188. Do not attribute it to Sloane MS 3191 solely because both manuscripts participate in Dee's wider angelic-magic work."
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "R_BIBLE_QUMRAN",
+      "from_claim": "C_BIBLE",
+      "to_claim": "C_1QS",
+      "relation_type": "later_attestation_of",
+      "evidence_source_ids": [
+        "S_HEB_LEX",
+        "S_1QS"
+      ],
+      "epistemic_status": "interpretive",
+      "note": "Tracks later use of the same Hebrew lexeme; does not claim direct influence."
+    },
+    {
+      "relation_id": "R_QUMRAN_WAR",
+      "from_claim": "C_1QS",
+      "to_claim": "C_1QM",
+      "relation_type": "shares_lexeme_with",
+      "evidence_source_ids": [
+        "S_1QS",
+        "S_1QM"
+      ],
+      "epistemic_status": "documented",
+      "note": "Both texts use Belial in Qumran sectarian discourse, while their literary functions remain distinct."
+    },
+    {
+      "relation_id": "R_QUMRAN_PAUL",
+      "from_claim": "C_1QM",
+      "to_claim": "C_PAUL",
+      "relation_type": "later_attestation_of",
+      "evidence_source_ids": [
+        "S_1QM",
+        "S_2COR"
+      ],
+      "epistemic_status": "interpretive",
+      "note": "Lexical and conceptual comparison only; direct literary dependence is not established."
+    },
+    {
+      "relation_id": "R_PAUL_WEYER",
+      "from_claim": "C_PAUL",
+      "to_claim": "C_WEYER",
+      "relation_type": "later_attestation_of",
+      "evidence_source_ids": [
+        "S_2COR",
+        "S_WEYER"
+      ],
+      "epistemic_status": "interpretive",
+      "note": "A later historical reconfiguration of the name, not proof of an uninterrupted or uniform tradition."
+    },
+    {
+      "relation_id": "R_WEYER_SCOT",
+      "from_claim": "C_WEYER",
+      "to_claim": "C_SCOT",
+      "relation_type": "later_attestation_of",
+      "evidence_source_ids": [
+        "S_WEYER",
+        "S_SCOT"
+      ],
+      "epistemic_status": "documented",
+      "note": "Scot's 1584 English text transmits Weyer's catalogue; compare wording and omissions before asserting exact textual identity."
+    }
+  ]
+}
